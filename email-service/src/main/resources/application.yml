@@ -1,0 +1,41 @@
+spring:
+  application:
+    name: email-service
+  datasource:
+    url: jdbc:postgresql://localhost:5432/ms_email
+    username: postgres
+    password: 1234
+    driver-class-name: org.postgresql.Driver
+  mail:
+    host: smtp.gmail.com
+    port: 587
+    username: samuelsellen19@gmail.com
+    password: nddnuxtuqoeisfkw
+  rabbitmq:
+    addresses: amqps://koquifdd:AppEGTl8a6LibJSeKYqpsv6k5lmY9TTh@jaragua.lmq.cloudamqp.com/koquifdd
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+
+rabbitmq:
+  queueEmail:
+    criar: auth.criar.user
+  exchange: auth.exchange
+  routing:
+    criar: routing.criar.user
+
+server:
+  port: 8081
+
+eureka:
+  client:
+    fetch-registry: true
+    register-with-eureka: true
+    service-url:
+      defaultZone: http://localhost:8761/eureka
+  instance:
+    prefer-ip-address: true

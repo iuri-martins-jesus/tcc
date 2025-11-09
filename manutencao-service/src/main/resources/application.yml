@@ -1,0 +1,30 @@
+spring:
+  application:
+    name: manutencao-service
+  datasource:
+    url: jdbc:postgresql://localhost:5433/ms_manutencao
+    username: postgres
+    password: 1234
+    driver-class-name: org.postgresql.Driver
+  jpa:
+    hibernate:
+      ddl-auto: update
+  rabbitmq:
+    addresses: amqps://koquifdd:AppEGTl8a6LibJSeKYqpsv6k5lmY9TTh@jaragua.lmq.cloudamqp.com/koquifdd
+
+eureka:
+  client:
+    fetch-registry: true
+    register-with-eureka: true
+    service-url:
+      defaultZone: http://localhost:8761/eureka
+  instance:
+    prefer-ip-address: true
+
+api:
+  security:
+    token:
+      secret: uss{GsdsaJ=0E&=c#22dsa6?&#*nv32sdawsV&uss{GsdsaJ=0E&=c#22dsa6?&#*nv32sdaws6huss{GsdsaJ=0E&=c#22dsa6?&#*nv32sdaws8buss{GsdsaJ=0E&=c#22dsa6?&#*nv32sdaws
+
+server:
+  port: 8091
